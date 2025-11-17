@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wa Afrika Bend - Music</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo-placeholder.png" alt="Wa Afrika Bend logo" class="logo" />
+        <div>
+          <h1 class="site-title" data-i18n="bandName">Wa Afrika Bend</h1>
+          <p class="site-tagline" data-i18n="tagline">Bringing rhythm to every moment</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+        <ul id="navList" class="nav-list"></ul>
+      </nav>
+      <div class="header-actions">
+        <button id="langBtn" class="lang-btn">EN | SW</button>
+        <a class="btn primary" href="contact.html" data-i18n="book">Book Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="music" class="section music-section">
+    <div class="container">
+      <h2 data-i18n="music">Music</h2>
+      <p class="muted" data-i18n="musicLead">Play our latest singles or browse albums.</p>
+      <div id="musicList" class="music-list"></div>
+      <div class="player-bar" id="playerBar">
+        <div id="playerInfo">No song selected</div>
+        <audio id="audioPlayer" controls></audio>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Wa Afrika Bend. <span data-i18n="rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
